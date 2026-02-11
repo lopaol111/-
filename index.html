@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot Pro</title>
+    <!-- ربط ملف التنسيق -->
+    <link rel="stylesheet" href="style.css">
+    <!-- مكتبة لمعالجة نصوص المارك داون والأكواد -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+
+    <div class="main-container">
+        <header>
+            <h1>المساعد الذكي</h1>
+            <p>متصل عبر AI Free Forever</p>
+        </header>
+
+        <div id="chat-box" class="chat-box">
+            <!-- هنا راح تظهر الرسائل -->
+            <div class="message bot-message">
+                <div class="content">هلا والله! شلون أكدر أساعدك اليوم؟</div>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <textarea id="user-input" placeholder="اكتب رسالتك هنا..."></textarea>
+            <button id="send-btn" onclick="sendMessage()">إرسال 🚀</button>
+        </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت -->
+    <script src="script.js"></script>
+</body>
+</html>
